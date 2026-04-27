@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "name": "Paleta Radiance",
+        "description": "Sombras cintilantes e foscas para looks versáteis e sofisticados.",
+        "price": "129,90",
+        "image": "https://m.media-amazon.com/images/I/61FkMz5kW-L._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Batom Velvet",
+        "description": "Textura aveludada e cobertura intensa para uma cor que dura o dia todo.",
+        "price": "49,90",
+        "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTmKZHv1FlMexJetr0rHfJlq7rnV5K5VayPI8cI2ddXxaJJFW-t6_nWJEIojOeZOGy-t9Daf_OndS-sul4HjgnXOlkz2Nqe1GP5SpHwx52N-xILdREUnpiW"
+    },
+    {
+        "id": 3,
+        "name": "Iluminador Glow",
+        "description": "Fórmula leve com brilho suave para um acabamento natural e radiante.",
+        "price": "69,90",
+        "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQK8B2kPYSUYNzJBahgb--YEi1-meyhr_MFFsUAzNoZrYZP9nShNd5bwGrpUJJ09FYtZDUjGJFBfeLAvedEbJz1y_70PX_KXHNrKU1OuYUpR2cT5rIjmp-k_SA"
+    },
+    {
+        "id": 4,
+        "name": "Kit de Pincéis Pro",
+        "description": "Conjunto completo para aplicação precisa e acabamentos profissionais.",
+        "price": "159,90",
+        "image": "https://http2.mlstatic.com/D_NQ_NP_924558-MLB88697376347_072025-O-kit-8-mini-pinceis-de-maquiagem-com-estojo-para-bolsa-viagem.webp"
+    },
+    {
+        "id": 5,
+        "name": "Máscara de Cílios Volume",
+        "description": "Alonga e volumiza os cílios com fórmula resistente à água.",
+        "price": "39,90",
+        "image": "https://cdn.awsli.com.br/600x450/1874/1874530/produto/390397387/a25eb71c63ae8873546b29da5cf20b3c-4qr0oi0ph3.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Base Líquida Matte",
+        "description": "Cobertura perfeita e acabamento matte para pele natural.",
+        "price": "89,90",
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/393/648/products/whatsapp-image-2020-11-02-at-15-46-2811-e51d83825a01bae9d716043439605734-480-0.webp"
+    },
+    {
+        "id": 7,
+        "name": "Blush Rosé",
+        "description": "Cor rosada suave para um toque de frescor nas bochechas.",
+        "price": "59,90",
+        "image": "https://www.kimake.com.br/image/cache/data/eftr/Img_ftr_rp_1196802-1160x1160.JPG?version=20260304032147"
+    },
+    {
+        "id": 8,
+        "name": "Primer Facial Hidratante",
+        "description": "Prepara a pele para maquiagem, hidrata e prolonga a duração.",
+        "price": "79,90",
+        "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 9,
+        "name": "Perfume Floral Elegante",
+        "description": "Fragrância floral sofisticada para o dia a dia.",
+        "price": "199,90",
+        "image": "https://m.media-amazon.com/images/I/61zzGAbO1PL._AC_UF1000,1000_QL80_.jpg"
+    }
+]

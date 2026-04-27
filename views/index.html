@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beauty Boutique | Maquiagem e Beleza</title>
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+    <header class="sticky-header">
+        <div class="brand">
+            <img src="/logo.svg" alt="Beauty Boutique Logo" class="logo" />
+            Beauty Boutique
+        </div>
+        <nav class="top-nav">
+            <a href="#hero">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <button class="sidebar-toggle" aria-label="Abrir menu lateral">☰</button>
+        <button class="hamburger-toggle" aria-label="Abrir menu hambúrguer">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+        <button class="sidebar-close" aria-label="Fechar menu lateral">✕</button>
+        <div class="sidebar-brand">Menu de Beleza</div>
+        <nav class="sidebar-nav">
+            <a href="#hero">Home</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="hamburger-menu" id="hamburgerMenu">
+        <nav>
+            <a href="#hero">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </div>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-copy">
+                <span>Beleza com personalidade</span>
+                <h1>Makeup Studio para renovar seu visual</h1>
+                <p>Descubra tendências, looks profissionais e produtos selecionados para a sua rotina de maquiagem.</p>
+                <div class="hero-actions">
+                    <a href="#produtos" class="btn primary">Ver Produtos</a>
+                    <button class="btn secondary" id="openSidebar">Abrir Sidebar</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://www.estadao.com.br/recomenda/wp-content/uploads/2024/09/AdobeStock_351323406.jpeg.webp"
+                    alt="Maquiagem Beauty Boutique" />
+            </div>
+        </section>
+
+        <section class="cards-section" id="produtos">
+            <header>
+                <span>Descubra</span>
+                <h2>Favoritos da Estação</h2>
+                <p>Tudo que você precisa para um look elegante e moderno.</p>
+            </header>
+            <div class="cards-grid" id="productGrid"></div>
+        </section>
+
+        <section class="info-section" id="servicos">
+            <div class="info-card">
+                <h3>Consultoria de imagem</h3>
+                <p>Agende uma sessão para criar a make ideal para cada ocasião.</p>
+            </div>
+            <div class="info-card">
+                <h3>Treinamento profissional</h3>
+                <p>Aprenda truques de aplicação rápida e resultados duradouros.</p>
+            </div>
+            <div class="info-card">
+                <h3>Entrega expressa</h3>
+                <p>Produtos chegam rápido com embalagem segura e elegante.</p>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contato">
+            <div class="contact-copy">
+                <span>Estamos aqui</span>
+                <h2>Fale com nossa equipe</h2>
+                <p>Envie sua dúvida ou pedido e vamos te responder em poucos minutos.</p>
+            </div>
+            <form id="contactForm" class="contact-form">
+                <input type="text" name="name" placeholder="Nome" required />
+                <input type="email" name="email" placeholder="E-mail" required />
+                <textarea name="message" rows="5" placeholder="Mensagem" required></textarea>
+                <button type="submit" class="btn primary">Enviar Mensagem</button>
+                <p class="form-status" id="formStatus"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Beauty Boutique © 2026 | Maquiagem, skincare e confiança.</p>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+
+</html>
